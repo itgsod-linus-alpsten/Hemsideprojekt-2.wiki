@@ -2,7 +2,7 @@
 Kunden är ett lantbruksgymnasium i Hälsingland. 
 
 # Målgrupper
-+ Ungdomar som snart ska eller nyligen har gått ut grundskolan.
++ Personer som är intresserade av lantbruk.
 
 # Personas
 ## Persona 1, Kalle
