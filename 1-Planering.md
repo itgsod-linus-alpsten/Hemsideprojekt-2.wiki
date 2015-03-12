@@ -29,6 +29,8 @@ En bild på en traktor på ett fält. Traktorn ska vara på vänster sida av tra
 
 ***Meny:***
 
+Dropdown alternativ för vissa av knapparna. todo...
+
 I den här ordningen:
 + "Hem" knapp som är en länk till "startsida" sidan.
 + "Inriktningar" knapp som är en länk till "inriktningar" sidan.
