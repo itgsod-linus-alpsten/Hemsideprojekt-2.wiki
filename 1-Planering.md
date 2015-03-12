@@ -10,7 +10,17 @@ Kunden är ett lantbruksgymnasium i Hälsingland som heter Potatisgymnasiet. Pot
 
 ## 1.2.2 Personas
 ### Persona 1, Kalle
-Kalle är 16 år och ska snart sluta grundskolan. Kalle har växt upp på en farm. Han är väldigt intresserad av lantbruk, därför vill han börja jobba på hans föräldrars farm efter grundskolan. Men hans förändrar, Karl och Kerstin, säger att han måste ha en utbildning inom lantbruk innan han kan börja jobba på heltid.
+Kalle är 16 år och ska snart sluta grundskolan. Kalle har växt upp på en farm i Hälsingland. Han är väldigt intresserad av lantbruk, därför vill han börja jobba på hans föräldrars farm efter grundskolan. Men hans förändrar, Karl och Kerstin, säger att han måste ha en utbildning inom lantbruk innan han kan börja jobba på heltid.
 
 ### Persona 2, Karin
 Karin är 20 år och har jobbat på flera olika säsongsjobb efter att hon slutat gymnasiet. Säsongsjobb som t.ex. jobb på en skidanläggning. Karin brukar ha mycket fritid när hon jobbar under sommaren, då brukar hon kolla på många serier, filmer och dokumentärer för att fördriva tid.
+
+## 1.2.3 Scenarios
+### Scenarios för Persona 1, Kalle
+#### 1
+Det börjar bli dags för Kalle att välja gymnasium. Kalle vill gå på ett lantbruks gymnasium så att han kan börja jobba på hans föräldrars farm. När Kalle googlar på "lantbruksgymnasium i hälsingland" så hittar han Potatisgymnasiets fantastiska hemsida. På sidan står det att Potatisgymnasiet erbjuder traktorkörkort, vilket Kalle fastnar direkt för. Kalle bestämmer sig för att söka till Potatisgymnasiet.
+
+### Scenarios för Persona 2, Karin
+#### 1
+En dag kollar Karin på en dokumentär om lantbruk. När hon kollar på dokumentären så blir hon intresserad av hur moderniserat lantbruk är. Karin trodde att man gjorde nästan allt manuelt på en farm, men nu när hon tittade på en dokumentär om lantbruk så insåg hon att många maskiner används inom lantbruk. Karin har under en lång tid varit osäker på vad hon vill jobba som, men nu har hon bestämt sig för att se om lantbruk passar henne.
+
