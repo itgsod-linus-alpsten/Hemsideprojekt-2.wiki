@@ -22,3 +22,9 @@ Det börjar bli dags för Kalle att välja gymnasium. Kalle vill gå på ett lan
 ### Scenario för Persona 2, Karin
 En dag kollar Karin på en dokumentär om lantbruk. När hon kollar på dokumentären så blir hon intresserad av hur moderniserat lantbruk är. Karin trodde att man gjorde nästan allt manuelt på en farm, men nu när hon tittade på en dokumentär om lantbruk så insåg hon att många maskiner används inom lantbruk. Karin har under en lång tid varit osäker på vad hon vill jobba som, men nu har hon bestämt sig för att se om lantbruk passar henne. Karin använder googles "Jag har tur" funktion när hon googlar på "lantbruksgymnasium" och hamnar på Potatisgymnasiets hemsida.
 
+# 1.3 Mockup
+## Vad ska finnas på sidan?
+***Header:***
+En bild på en traktor på ett fält. Traktorn ska vara på vänster sida av traktorn och det ska stå "Potatisgymnasiet" på höger sida av traktorn. Texten ska täcka en stor del av headern. Om jag inte kan hitta en passande bild så ska jag ha en bild på en traktor som en icon för sidan på höger sida av headern och på vänster sida av traktorn så ska det stå "Potatisgymnasiet". Hela headern ska vara en länk till startsidan.
+
+...
