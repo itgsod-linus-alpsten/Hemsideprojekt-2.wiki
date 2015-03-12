@@ -1,5 +1,5 @@
 # Kundbeskrivning
-Kunden är ett lantbruksgymnasium i Hälsingland. 
+Kunden är ett lantbruksgymnasium i Hälsingland som heter Potatisgymnasiet. Potatisgymnasiets mål är framför allt att lära deras elever om lantbruk, men också öka intresset för lantbruk. Potatisgymnasiet vill visa att de är modernt lantbruksgymnasium och att de är seriösa om att lära ut om lantbruk.
 
 # Målgrupper
 + Personer som är intresserade av lantbruk.
