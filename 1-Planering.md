@@ -28,6 +28,8 @@ En dag kollar Karin på en dokumentär om lantbruk. När hon kollar på dokument
 En bild på en traktor på ett fält. Traktorn ska vara på vänster sida av traktorn och det ska stå "Potatisgymnasiet" på höger sida av traktorn. Texten ska täcka en stor del av headern. Om jag inte kan hitta en passande bild så ska jag ha en bild på en traktor som en icon för sidan på höger sida av headern och på vänster sida av traktorn så ska det stå "Potatisgymnasiet". Hela headern ska vara en länk till startsidan.
 
 ***Meny:***
+
+I den här ordningen:
 + "Hem" knapp som är en länk till "startsida" sidan.
 + "Inriktningar" knapp som är en länk till "inriktningar" sidan.
 + "Om oss" knapp som är en länk till "om oss" sidan.
