@@ -29,7 +29,10 @@ En bild på en traktor på ett fält. Traktorn ska vara på vänster sida av tra
 
 ***Meny:***
 "Hem" knapp som är en länk till "startsida" sidan.
-"Om oss" knapp som är en länk till "om oss" sidan.
 "Inriktningar" knapp som är en länk till "inriktningar" sidan.
+C.R.A.***P***
+Om oss och Kontakta oss hör ihop.
+
+"Om oss" knapp som är en länk till "om oss" sidan.
 "Kontakta oss" knapp som är en länk till "kontakta oss" sidan.
 ...
